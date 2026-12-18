@@ -1,0 +1,15 @@
+# Environments
+.venv*/
+__pycache__/
+*.pyc
+
+# Model checkpoints and weights (download via the links in README.md)
+*.tflite
+v4_0/
+weights/
+
+# Generated or personal media
+avatars/
+test_assets/
+*.obj
+*.glb
